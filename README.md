@@ -14,5 +14,5 @@ Thank You for seeing this project out.
 <br> <br>
 
 ### Image:
- [!Image](image1.png)
- [!Image](image2.png)
+ ![Image](image1.png)
+ ![Image](image2.png)
